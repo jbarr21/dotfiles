@@ -24,7 +24,7 @@ function _src-local() {
 
 # Run dotfiles script, then source.
 function dotfiles() {
-  $DOTFILES/bin/dotfiles "$@" && src
+  $DOTFILES/bin/dotfiles "$@" && _src
 }
 
 _src
