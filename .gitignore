@@ -34,7 +34,12 @@ config/nvim/plugin/packer_compiled.lua
 # Opencode
 /config/opencode/*
 !/config/opencode/tui.json
+!/config/opencode/rex-resume/
 
 # Herdr
 /config/herdr/*
 !/config/herdr/config.toml
+
+# Rex: written and rewritten by "rex terminfo setup", machine-specific paths
+/config/rex/ssh_config
+/config/rex/terminfo-hosts
