@@ -116,6 +116,12 @@ rex.set("resume.trust.aifx-opencode", {
   },
 })
 
+-- Neovim reports `nvim -S <session file>` itself (config/nvim/lua/config/rex_resume.lua).
+-- Only session files it keeps in its own state directory are trusted.
+rex.set("resume.trust.nvim", {
+  command = { "nvim", "-S", rex.match.under("~/.local/state/nvim/rex-sessions") },
+})
+
 -- lazygit doesn't report itself, so match the running command line.
 -- No `flags`: only a bare `lazygit` is resumed.
 rex.set("resume.trust.lazygit", {
